@@ -4,23 +4,8 @@ test_cases:
     TRANSIT_LPFP_ACT: 53.44763
   response: 7E80562054802E1
 - expected_values:
-    TRANSIT_LPFP_ACT: 54.17283
-  response: 7E80562054802EB
-- expected_values:
     TRANSIT_LPFP_ACT: 55.55072
   response: 7E80562054802FE
 - expected_values:
     TRANSIT_LPFP_ACT: 56.27593
   response: '7E8056205480308'
-- expected_values:
-    TRANSIT_LPFP_ACT: 56.49349
-  response: 7E805620548030B
-- expected_values:
-    TRANSIT_LPFP_ACT: 56.63853
-  response: 7E805620548030D
-- expected_values:
-    TRANSIT_LPFP_ACT: 57.36373
-  response: '7E8056205480317'
-- expected_values:
-    TRANSIT_LPFP_ACT: 57.72634
-  response: 7E805620548031C

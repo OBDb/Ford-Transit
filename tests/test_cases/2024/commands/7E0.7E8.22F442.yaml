@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
+    TRANSIT_BAT_V_7E0: 14.246
+  response: 7E80562F44237A6
+- expected_values:
     TRANSIT_BAT_V_7E0: 14.273
   response: 7E80562F44237C1
+- expected_values:
+    TRANSIT_BAT_V_7E0: 14.3
+  response: 7E80562F44237DC
 - expected_values:
     TRANSIT_BAT_V_7E0: 14.328
   response: 7E80562F44237F8
@@ -12,3 +18,6 @@ test_cases:
 - expected_values:
     TRANSIT_BAT_V_7E0: 14.382
   response: 7E80562F442382E
+- expected_values:
+    TRANSIT_BAT_V_7E0: 14.437
+  response: 7E80562F4423865

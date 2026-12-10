@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22DD05
+test_cases:
+- expected_values:
+    TRANSIT_EXT_TEMP: 50
+  response: 7E80462DD055A
+- expected_values:
+    TRANSIT_EXT_TEMP: 55
+  response: 7E80462DD055F

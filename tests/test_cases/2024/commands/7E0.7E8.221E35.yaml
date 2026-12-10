@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221E35
+test_cases:
+- expected_values:
+    TRANSIT_DES_TQ_CONV_SLIP: 0
+  response: 7E805621E350000
+- expected_values:
+    TRANSIT_DES_TQ_CONV_SLIP: 4
+  response: 7E805621E350010
+- expected_values:
+    TRANSIT_DES_TQ_CONV_SLIP: 5
+  response: 7E805621E350014
+- expected_values:
+    TRANSIT_DES_TQ_CONV_SLIP: 13
+  response: 7E805621E350034
+- expected_values:
+    TRANSIT_DES_TQ_CONV_SLIP: 190
+  response: 7E805621E3502F8
+- expected_values:
+    TRANSIT_DES_TQ_CONV_SLIP: 1023
+  response: 7E805621E350FFC

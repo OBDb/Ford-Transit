@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.220415|f=2019-
+test_cases:
+- expected_values:
+    TRANSIT_PCM_ENG_EOP_RAW: 256
+  response: '7E8056204150100'
+- expected_values:
+    TRANSIT_PCM_ENG_EOP_RAW: 259
+  response: '7E8056204150103'
+- expected_values:
+    TRANSIT_PCM_ENG_EOP_RAW: 260
+  response: '7E8056204150104'
+- expected_values:
+    TRANSIT_PCM_ENG_EOP_RAW: 263
+  response: '7E8056204150107'
+- expected_values:
+    TRANSIT_PCM_ENG_EOP_RAW: 264
+  response: '7E8056204150108'
+- expected_values:
+    TRANSIT_PCM_ENG_EOP_RAW: 269
+  response: 7E805620415010D
+- expected_values:
+    TRANSIT_PCM_ENG_EOP_RAW: 576
+  response: '7E8056204150240'

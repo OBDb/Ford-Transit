@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2203E3
+test_cases:
+- expected_values:
+    TRANSIT_PF_DIFF_P_FEEDBACK_V: 1.94423
+  response: 7E8056203E307C6
+- expected_values:
+    TRANSIT_PF_DIFF_P_FEEDBACK_V: 1.96866
+  response: 7E8056203E307DF
+- expected_values:
+    TRANSIT_PF_DIFF_P_FEEDBACK_V: 1.9882
+  response: 7E8056203E307F3
+- expected_values:
+    TRANSIT_PF_DIFF_P_FEEDBACK_V: 1.99308
+  response: 7E8056203E307F8
+- expected_values:
+    TRANSIT_PF_DIFF_P_FEEDBACK_V: 2.03704
+  response: 7E8056203E30825
+- expected_values:
+    TRANSIT_PF_DIFF_P_FEEDBACK_V: 2.04193
+  response: 7E8056203E3082A
+- expected_values:
+    TRANSIT_PF_DIFF_P_FEEDBACK_V: 2.06636
+  response: 7E8056203E30843
+- expected_values:
+    TRANSIT_PF_DIFF_P_FEEDBACK_V: 2.91634
+  response: 7E8056203E30BA9

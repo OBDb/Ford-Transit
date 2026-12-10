@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TRANSIT_TP_RLI: null
   response: '72E056228180000'
+- expected_values:
+    TRANSIT_TP_RLI: null
+  response: 72E056228180BB8

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220598
+test_cases:
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 28
+  response: 7E8056205981CE7
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 33
+  response: '7E8056205982108'
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 37
+  response: '7E8056205982529'
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 41
+  response: 7E805620598294A
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 45
+  response: 7E8056205982D6B
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 49
+  response: 7E805620598318C
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 53
+  response: 7E80562059835AD
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 57
+  response: 7E80562059839CE
+- expected_values:
+    TRANSIT_RAW_7E0_0598: 61
+  response: 7E8056205983DEF

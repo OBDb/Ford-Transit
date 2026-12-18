@@ -618,7 +618,7 @@
   "signals": [
     {"id": "TRANSIT_GRILL_SHUTTER_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Grill shutter position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0598"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0598"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "TRANSIT_RAW_7E0_0598", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E0 22 0598", "description": "Captured to learn this reply's layout. Candidate: alternator duty cycle."}
   ]},
@@ -666,7 +666,7 @@
   "signals": [
     {"id": "TRANSIT_LOW_SIDE_FUEL_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 32767, "div": 2, "unit": "kilopascal" }, "name": "Low side fuel rail pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0651"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0651"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "TRANSIT_RAW_7E0_0651", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E0 22 0651", "description": "Captured to learn this reply's layout. Candidate: selected drive mode."}
   ]},
@@ -1096,7 +1096,7 @@
   "signals": [
     {"id": "TRANSIT_EXT_TEMP", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Exterior ambient temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F403"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F403"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "TRANSIT_FUEL_SYS_1", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel system 1 status"}
   ]},
@@ -1140,7 +1140,7 @@
   "signals": [
     {"id": "TRANSIT_MIL_DIST", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance with MIL"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F423"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F423"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "TRANSIT_FRP_G", "path": "Fuel", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Fuel rail gauge pressure"}
   ]},
@@ -1204,7 +1204,7 @@
   "signals": [
     {"id": "TRANSIT_EGT_B1", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature, bank 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F49D"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F49D"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "TRANSIT_FUEL_RATE",  "path": "Fuel", "fmt": {           "len": 16, "max": 1310.7, "div": 50, "unit": "gramsPerSecond" }, "name": "Engine fuel rate"},
     {"id": "TRANSIT_VFUEL_RATE", "path": "Fuel", "fmt": {"bix": 16, "len": 16, "max": 1310.7, "div": 50, "unit": "gramsPerSecond" }, "name": "Vehicle fuel rate"}

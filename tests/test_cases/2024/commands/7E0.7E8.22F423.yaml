@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F423
+test_cases:
+- expected_values:
+    TRANSIT_FRP_G: 1560
+  response: 7E80562F423009C
+- expected_values:
+    TRANSIT_FRP_G: 2540
+  response: 7E80562F42300FE
+- expected_values:
+    TRANSIT_FRP_G: 2570
+  response: 7E80562F4230101
+- expected_values:
+    TRANSIT_FRP_G: 10570
+  response: 7E80562F4230421

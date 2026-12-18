@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F403
+test_cases:
+- expected_values:
+    TRANSIT_FUEL_SYS_1: 2
+  response: 7E80562F4030202
+- expected_values:
+    TRANSIT_FUEL_SYS_1: 4
+  response: 7E80562F4030404

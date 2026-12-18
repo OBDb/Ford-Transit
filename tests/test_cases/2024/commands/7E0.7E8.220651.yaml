@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220651
+test_cases:
+- expected_values:
+    TRANSIT_RAW_7E0_0651: 0
+  response: '7E80462065100'
+- expected_values:
+    TRANSIT_RAW_7E0_0651: 4
+  response: '7E80462065104'
